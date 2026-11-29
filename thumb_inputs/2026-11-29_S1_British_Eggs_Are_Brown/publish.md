@@ -1,0 +1,13 @@
+# Yayın: Why British Eggs Are Brown
+- Kanal: TOSON (Zernio hesap 6adae73a052a4e71e835df80)
+- Zernio post: 6b0bc714b146030a89643008 · durum: scheduled 2026-11-29T09:00:00Z (12:00 İstanbul)
+- YouTube: (yayınlanınca bağlanacak)
+- final_url: https://media.zernio.com/media/1795933971309_1a876ed13dfde0fc_FINAL_2026-11-29_S1_British_Eggs_Are_Brown.mp4
+- final_bayt: 8891787
+- final_md5: 31fc518935f72a59f3dbdce7feb437c6
+- Süre 27,82 sn · hook 26/30 (3 taze critic: 26, 25*, 26) · genel 86/100 · ilk kare testi GEÇTİ · takılma GEÇTİ · ses GEÇTİ · SFX GEÇTİ
+- Tahmin: devam %72, ort. izlenme %84, ort. 23 sn
+- Önizleme: /mnt/project-files/TheOtherSideOfNormal/Short_Previews/2026-11-29_S1_British_Eggs_Are_Brown_preview.mp4
+- Drive final: kapak thread'inde (Yol B, curl)
+- Başlık: Why British Eggs Are Brown
+- İlk yorum: Brown or white: what colour are the eggs where you live? What should we compare next?
