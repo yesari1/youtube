@@ -1,0 +1,13 @@
+# Yayın: Why US Mail Trucks Steer From the Right
+- Kanal: TOSON (Zernio hesap 6adae73a052a4e71e835df80)
+- Zernio post: 6b0bfd2ebe70b37aa6784458 · durum: scheduled 2026-11-29T14:00:00Z (17:00 İstanbul)
+- YouTube: (17:00'de yayına girince id belli olur)
+- final_url: https://media.zernio.com/media/1795947820539_6fb274aa614b986f_FINAL_2026-11-29_S2_US_Mail_Trucks_Steer_Right.mp4
+- final_bayt: 7633348
+- final_md5: 3145d136cafaace48303f7cd611db8ca
+- Süre 24,5 sn · hook v2 25/30 (render v6, tur 2; v4 22) · genel 80/100 (tur 2; tur 1 75) · gerçekçilik 4/5 → van ölçeği, hayalet ağaç, sarı kaldırım çizgisi v7'de düzeltildi · takılma GEÇTİ · vo_check 0 KALDI · hook_check 1 KALDI (H3e hız 3,57 k/sn)
+- Tahmin: devam %69, ort. izlenme %86, ort. 21 sn
+- Önizleme: /mnt/project-files/TheOtherSideOfNormal/Short_Previews/2026-11-29_S2_US_Mail_Trucks_Steer_Right_preview.mp4
+- Drive final: kapak thread'inde (Yol B, Zernio URL)
+- Başlık: Why US Mail Trucks Steer From the Right
+- firstComment: Mailbox at the curb or a letterbox in the front door: which one do you have? What should we compare next?
