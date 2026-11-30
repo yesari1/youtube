@@ -1,0 +1,12 @@
+# Yayın: British Kids Wear Ties to School
+- Kanal: TOSON (Zernio hesap 6adae73a052a4e71e835df80)
+- Zernio post: 6b0d1aebb9c61d57b82cfeaa · durum: scheduled 2026-11-30T09:00:00Z (12:00 İstanbul)
+- YouTube: (yayında 12:00 İst; id yayından sonra bağlanacak)
+- final_url: https://media.zernio.com/media/1796020969658_2e3f3f3562c51d63_FINAL_2026-11-30_S1_British_Kids_Wear_Ties.mp4
+- final_bayt: 12372675
+- final_md5: c8b28f95c38e670729eea7fa0de01042
+- Süre 26,2 sn · 7 render · hook v2 24/30 (son taze critic) · genel 84/100 · gerçekçilik 5/5 · ilk kare testi GEÇTİ · takılma GEÇTİ · yankı GEÇTİ (16,5) · ses netliği GEÇTİ · SFX GEÇTİ
+- Tahmin: devam %60, ort. izlenme %86, ort. 22,5 sn
+- Önizleme: /mnt/project-files/TheOtherSideOfNormal/Short_Previews/2026-11-30_S1_British_Kids_Wear_Ties_preview.mp4
+- Drive final: kapak thread'inde (Yol B, curl)
+- İlk yorum: Did your school have a uniform? Tie or no tie? What should we compare next?
