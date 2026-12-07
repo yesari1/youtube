@@ -1,0 +1,11 @@
+# Yayın — 2026-12-09 S1 TOSON (Ülke çifti: FR-US) — 07.12'de erken üretildi
+- Başlık: Why France Has So Many Roundabouts
+- YouTube: (yayın 09.12 12:00 İst, link yayından sonra)
+- Zernio post: 6b162c097661d72036627e08 (2026-12-09T09:00:00Z, scheduled) · hesap TOSON 6adae73a052a4e71e835df80
+- Süre 28,07 sn · 68 kelime · hook critic 24/30 v2 (A6 B7 C3 D4 E4) · genel critic 85 · Gerçekçilik 10/10 EVET · Hareket (motion_check): GEÇTİ (24,05/25,05 M1 = vinç zoom'u, critic onayı) · takılma GEÇTİ · yankı GEÇTİ (14,4) · hook_check 0 KALDI (twist 'stop' 1,32 sn, H1b 1,90) · VO netliği: tam dosyada whisper son cümleyi çöktürdü, izole transkript temiz (iki ayrı kontrol)
+- Başlık kalıbı: Why · Küresel: EVET · Aile: Trafik lambası / kavşak
+- Tahmin: %68 izlemeye devam (hook critic)
+- Final (scratch): /root/films/s1_rond/renders/FINAL_2026-12-09_S1_France_Roundabouts.mp4
+- Önizleme: TheOtherSideOfNormal/Short_Previews/2026-12-09_S1_France_Roundabouts_preview.mp4
+- Müzik: "George Street Shuffle", Kevin MacLeod (CC BY 4.0)
+- Kaynaklar: TF1/OSM 2024 (~43.000), Kittelson (~8.800, 2021), décret 83-797 (1983) + 1984 işaret kararnamesi, IIHS
