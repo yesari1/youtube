@@ -1,0 +1,11 @@
+# Yayın — 2026-12-10 S2 TOSON (US-UK) — 07.12'de erken üretildi (ayrı thread)
+- Başlık: Why British Money Is See-Through
+- YouTube: (10.12 17:00'de yayına girince eklenecek)
+- Zernio post: 6b1628168cfa09e072464375 (zamanlandı: 2026-12-10T14:00:00Z = 17:00 İst)
+- Süre 25,7 sn · 68 kelime · hook critic: 26/30 v2 (A6 B6 C5 D5 E4) · genel critic: 84 · Gerçekçilik: 10/10 EVET · Hareket (motion_check): GEÇTİ (M1 uyarıları el+not geçişi, araç yok) · takılma GEÇTİ · yankı GEÇTİ (14,4) · hook_check 0 KALDI · VO netliği 0 KALDI · SFX GEÇTİ (4 olay)
+- Başlık kalıbı: Why · Küresel: EVET · Aile: PARA (banknot)
+- Tahmin: %66 devam / %85 APV (perf.py'ye yazıldı)
+- Final: https://media.zernio.com/media/1796614165212_d5698718220ad4ca_FINAL_2026-12-10_S2_British_Money_See_Through.mp4 (md5 2cca2fce9290d3e977b1dd69967e90a0, 8329991 bayt)
+- Önizleme: TheOtherSideOfNormal/Short_Previews/2026-12-10_S2_British_Money_See_Through_preview.mp4
+- Müzik: "Daily Beetle", Kevin MacLeod (CC BY 4.0), VO'nun 19,4 dB altında
+- Açıklama/etiketler/ilk yorum: publish.json
